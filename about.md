@@ -39,13 +39,6 @@ Most of what I do sits in the open: components, releases, security fixes, the bo
       <span>Contributing to the OSGi runtime</span>
     </div>
   </div>
-  <div class="role-card">
-    <span class="role-icon">🔧</span>
-    <div class="role-details">
-      <strong>Apache ServiceMix PMC</strong>
-      <span>Project Management Committee member</span>
-    </div>
-  </div>
 </div>
 
 ## How I got here
@@ -62,7 +55,8 @@ I didn't plan any of this as a career path. I picked up a component that needed 
     <span class="timeline-when">2026</span>
     <span class="timeline-what">Security became the main thread</span>
     <span class="timeline-detail">
-      Running a weekly <a href="/2026/08/05/java-vulnerabilities-of-the-week-29-july-4-august-2026.html">Java vulnerabilities digest</a>,
+      Running two weekly security digests, one on <a href="/2026/08/05/java-vulnerabilities-of-the-week-29-july-4-august-2026.html">Java vulnerabilities</a>
+      and one on <a href="/2026/11/30/ai-security-week-of-23-29-november-2026.html">AI security</a>,
       getting Camel ready for <a href="/2026/05/06/apache-camel-is-preparing-for-post-quantum-cryptography.html">post-quantum cryptography</a>,
       and arguing that we need <a href="/2026/02/16/the-cve-stigma-we-need-a-new-security-culture.html">a better culture around CVEs</a>
       instead of treating every advisory as an accusation.
@@ -120,15 +114,30 @@ The rest of my time goes on the boundary between the project and the people usin
 
 ## Patents
 
-Alongside the open source work I have spent a lot of time on patents: 41 inventions so far, 22 of them granted. Most were filed during the Red Hat years and a few more since moving to IBM. Almost none of it is solo work, it is mostly with Paolo Antinori and Leigh Griffin, and the full record is on my [Google Scholar profile](https://scholar.google.com/citations?user=4QEpZp4AAAAJ){:target="_blank"}.
+Alongside the open source work I have spent a lot of time on patents: 49 inventions so far, 26 of them granted. Most were filed during the Red Hat years and a few more since moving to IBM. Almost none of it is solo work, it is mostly with Paolo Antinori and Leigh Griffin, and the full record is on my [Google Scholar profile](https://scholar.google.com/citations?user=4QEpZp4AAAAJ){:target="_blank"}.
 
-They fall into a few groups. A lot of messaging and event streaming: serializers, schemas, the claim check pattern, message sizing on mesh networks, compression for idempotent stores. Then secrets and key management, which is the same problem I ended up solving in the open with the Camel Vault property function. Then a long run of connected vehicle work: over the air updates, keyless entry, vehicle control on serverless functions. Lately it has been supply chain and AI: SBOM compliance, working out the minimal dependency update that clears a CVE, data provenance for foundational model training, and mediating access to quantum services.
+They fall into a few groups. A lot of messaging and event streaming: serializers, schemas, the claim check pattern, message sizing on mesh networks, compression for idempotent stores. Then secrets and key management, which is the same problem I ended up solving in the open with the Camel Vault property function. Then a long run of connected vehicle work: over the air updates, keyless entry, vehicle control on serverless functions. Lately it has been security and AI: SBOM compliance, working out the minimal dependency update that clears a CVE, data provenance for foundational model training, mediating access to quantum services, and more recently container and runtime security, catching ransomware from a kernel monitor, binary threat detection, and looking inside the layers of a machine learning model.
 
 The part that takes the time is not the writing. It is prior art search: reading through everything already published in an area before you can argue that the thing in front of you is actually new. I have done a lot of that, on my own submissions and reviewing other people's, and it turns out to be a habit worth having well outside the patent process. It is the same instinct that tells you a brand new CVE is really the same bug shape you already saw two years ago.
 
-<h3>Granted (22)</h3>
+<h3>Granted (26)</h3>
 
 <ul class="patent-list">
+  <li class="patent-item">
+    <span class="patent-title">Migrating replicated secrets from a cloud environment to a local system</span>
+    <span class="patent-meta">US 12,756,720 &middot; granted 2026</span>
+    <span class="patent-with">with Leigh Griffin and Paolo Antinori</span>
+  </li>
+  <li class="patent-item">
+    <span class="patent-title">Migrating secrets from a cloud environment to a local system</span>
+    <span class="patent-meta">US 12,665,749 &middot; granted 2026</span>
+    <span class="patent-with">with Leigh Griffin and Paolo Antinori</span>
+  </li>
+  <li class="patent-item">
+    <span class="patent-title">Mitigating ransomware activity of a host system using a kernel monitor</span>
+    <span class="patent-meta">US 12,639,437 &middot; granted 2026</span>
+    <span class="patent-with">with Paolo Antinori</span>
+  </li>
   <li class="patent-item">
     <span class="patent-title">Message format indicator for resource-constrained devices</span>
     <span class="patent-meta">US 12,556,620 &middot; granted 2026</span>
@@ -200,6 +209,11 @@ The part that takes the time is not the writing. It is prior art search: reading
     <span class="patent-with">with Paolo Antinori</span>
   </li>
   <li class="patent-item">
+    <span class="patent-title">Authenticating electronic key devices</span>
+    <span class="patent-meta">US 12,208,768 &middot; granted 2025</span>
+    <span class="patent-with">with Paolo Antinori</span>
+  </li>
+  <li class="patent-item">
     <span class="patent-title">Object creation from schema for event streaming platform</span>
     <span class="patent-meta">US 12,197,401 &middot; granted 2025</span>
     <span class="patent-with">with Paolo Antinori</span>
@@ -221,7 +235,7 @@ The part that takes the time is not the writing. It is prior art search: reading
   </li>
   <li class="patent-item">
     <span class="patent-title">Cloud-based keyless entry system</span>
-    <span class="patent-meta">US 11,731,585 &middot; granted 2023 &middot; continuation US 12,214,747</span>
+    <span class="patent-meta">US 11,731,585 &middot; granted 2023 &middot; continuations US 12,214,747 and US 12,752,736</span>
     <span class="patent-with">with Paolo Antinori</span>
   </li>
   <li class="patent-item">
@@ -242,8 +256,38 @@ The part that takes the time is not the writing. It is prior art search: reading
 </ul>
 
 <details class="patent-more">
-  <summary>Filed and pending (19)</summary>
+  <summary>Filed and pending (23)</summary>
 <ul class="patent-list">
+  <li class="patent-item">
+    <span class="patent-title">Binary file threat detection based on pattern matching rule embeddings</span>
+    <span class="patent-meta">US 2026/0300486 &middot; published 2026</span>
+    <span class="patent-with">with Paolo Antinori</span>
+  </li>
+  <li class="patent-item">
+    <span class="patent-title">Dynamic access control of computing resources based on communication mechanism</span>
+    <span class="patent-meta">US 2026/0246779 &middot; published 2026</span>
+    <span class="patent-with">with Leigh Griffin</span>
+  </li>
+  <li class="patent-item">
+    <span class="patent-title">Migrating software applications from a cloud environment to a local system</span>
+    <span class="patent-meta">US 2026/0178321 &middot; published 2026</span>
+    <span class="patent-with">with Leigh Griffin and Paolo Antinori</span>
+  </li>
+  <li class="patent-item">
+    <span class="patent-title">Interaction profiling of machine learning model layers</span>
+    <span class="patent-meta">US 2026/0170404 &middot; published 2026</span>
+    <span class="patent-with">with Leigh Griffin</span>
+  </li>
+  <li class="patent-item">
+    <span class="patent-title">Container layer lineage for managing software execution</span>
+    <span class="patent-meta">US 2026/0169783 &middot; published 2026</span>
+    <span class="patent-with">with Leigh Griffin</span>
+  </li>
+  <li class="patent-item">
+    <span class="patent-title">Multithreaded infrastructure-as-code deployment</span>
+    <span class="patent-meta">US 2026/0161412 &middot; published 2026</span>
+    <span class="patent-with">with Paolo Antinori</span>
+  </li>
   <li class="patent-item">
     <span class="patent-title">Auditable data provenance for training dataset prediction in large foundational models</span>
     <span class="patent-meta">US 2026/0080305 &middot; published 2026</span>
@@ -295,11 +339,6 @@ The part that takes the time is not the writing. It is prior art search: reading
     <span class="patent-with">with Paolo Antinori</span>
   </li>
   <li class="patent-item">
-    <span class="patent-title">Migrating secrets from a cloud environment to a local system</span>
-    <span class="patent-meta">US 2024/0297782 &middot; published 2024</span>
-    <span class="patent-with">with Leigh Griffin and Paolo Antinori</span>
-  </li>
-  <li class="patent-item">
     <span class="patent-title">Key rotation based on traffic state</span>
     <span class="patent-meta">US 2024/0259197 &middot; published 2024</span>
     <span class="patent-with">with Paolo Antinori</span>
@@ -310,24 +349,19 @@ The part that takes the time is not the writing. It is prior art search: reading
     <span class="patent-with">with Paolo Antinori</span>
   </li>
   <li class="patent-item">
-    <span class="patent-title">Authenticating electronic key devices</span>
-    <span class="patent-meta">US 2023/0256936 &middot; published 2023</span>
-    <span class="patent-with">with Paolo Antinori</span>
-  </li>
-  <li class="patent-item">
     <span class="patent-title">Simplifying creation and publishing of schemas</span>
     <span class="patent-meta">US 2022/0334811 &middot; published 2022</span>
     <span class="patent-with">with Paolo Antinori</span>
   </li>
   <li class="patent-item">
+    <span class="patent-title">Guardian container layers for a secure container</span>
+    <span class="patent-meta">EP 4783051 &middot; published 2026</span>
+    <span class="patent-with">with Leigh Griffin</span>
+  </li>
+  <li class="patent-item">
     <span class="patent-title">Techniques for validating safety agreement compliance using SBOMs</span>
     <span class="patent-meta">EP 4636583 &middot; published 2025</span>
     <span class="patent-with">with Leigh Griffin and Paolo Antinori</span>
-  </li>
-  <li class="patent-item">
-    <span class="patent-title">Mitigating ransomware activity of a host system using a kernel monitor</span>
-    <span class="patent-meta">EP 4567648 &middot; published 2025</span>
-    <span class="patent-with">with Paolo Antinori</span>
   </li>
   <li class="patent-item">
     <span class="patent-title">Intra-vehicle over-the-air updates based on install timestamp</span>
@@ -347,6 +381,7 @@ The part that takes the time is not the writing. It is prior art search: reading
 Beyond integration, I'm passionate about:
 
 - Security and cryptography
+- AI and ML security
 - Cloud-native technologies
 - Developer experience and tooling
 
