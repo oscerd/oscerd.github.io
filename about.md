@@ -33,6 +33,13 @@ Most of what I do sits in the open: components, releases, security fixes, the bo
     </div>
   </div>
   <div class="role-card">
+    <span class="role-icon">🧰</span>
+    <div class="role-details">
+      <strong>Apache Commons PMC</strong>
+      <span>Maintaining reusable Java components</span>
+    </div>
+  </div>
+  <div class="role-card">
     <span class="role-icon">📦</span>
     <div class="role-details">
       <strong>Apache Karaf Committer</strong>
